@@ -1,0 +1,7 @@
+INFO: Test sequence initiated.
+INFO: Voltage stable at 3.3V.
+ERROR: Sector 44 write timeout.
+INFO: Read test passed.
+ERROR: Thermal limit exceeded on die 2.
+INFO: Calibration complete.
+ERROR: Sector 44 write timeout.
